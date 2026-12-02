@@ -1,1 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>A Little Secret ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #16000c, #4b0928, #18000e);
+    font-family: Georgia, serif;
+    color: white;
+    text-align: center;
+}
+
+.card {
+    width: 90%;
+    max-width: 390px;
+    padding: 35px 25px;
+    border: 1px solid #ff8ab555;
+    border-radius: 25px;
+    background: #ffffff0d;
+    box-shadow: 0 0 40px #ff4d8d22;
+}
+
+.small {
+    color: #ffb3ce;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+h1 {
+    color: #ff8ab5;
+    font-size: 30px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #ffe5ef;
+}
+
+.emoji {
+    font-size: 75px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #ff4d8d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 18px;
+    box-shadow: 0 5px 20px #ff4d8d44;
+}
+
+button:hover {
+    background: #ff78a8;
+}
+
+.hidden {
+    display: none;
+}
+
+.heart {
+    color: #ff8ab5;
+    font-size: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <!-- PAGE 1 -->
+
+    <div id="page1">
+        <div class="small">A SECRET MESSAGE</div>
+
+        <div class="emoji">🤫</div>
+
+        <h1>Hey You...</h1>
+
+        <p>
+            Someone has been thinking<br>
+            about you lately...
+        </p>
+
+        <p>
+            And they have a little secret.
+        </p>
+
+        <button onclick="showPage(2)">
+            Discover the secret
+        </button>
+    </div>
+
+
+    <!-- PAGE 2 -->
+
+    <div id="page2" class="hidden">
+        <div class="small">JUST BETWEEN US</div>
+
+        <div class="emoji">👀</div>
+
+        <h1>Are You Ready?</h1>
+
+        <p>
+            It's not a big secret...<br>
+            But it might make you<br>
+            spend a little money. 😌
+        </p>
+
+        <button onclick="showPage(3)">
+            Tell me already!
+        </button>
+    </div>
+
+
+    <!-- PAGE 3 -->
+
+    <div id="page3" class="hidden">
+        <div class="small">ONE LAST THING...</div>
+
+        <div class="emoji">🥺</div>
+
+        <h1>A Little Request</h1>
+
+        <p>
+            There's something I've been<br>
+            craving for a long time...
+        </p>
+
+        <p>
+            And I want it from<br>
+            my favourite person. ❤️
+        </p>
+
+        <button onclick="showPage(4)">
+            What is it?
+        </button>
+    </div>
+
+
+    <!-- PAGE 4 -->
+
+    <div id="page4" class="hidden">
+        <div class="small">THE BIG REVEAL</div>
+
+        <div class="emoji">🥟</div>
+
+        <h1>Mujhe khush dekhna chahte ho to please MOMO KHILA DO!</h1>
+
+        <p>
+            Pleaseee 🥺❤️<br>
+            Bahut mann kar raha hai...
+        </p>
+
+        <p>
+            Mere liye ek plate momos<br>
+            order kar do na! 😋
+        </p>
+
+        <button onclick="showPage(5)">
+            Achha, order karta hoon ❤️
+        </button>
+
+        <button onclick="showPage(6)"
+        style="background:#ffffff22;">
+            Nahi 😝
+        </button>
+    </div>
+
+
+    <!-- PAGE 5 -->
+
+    <div id="page5" class="hidden">
+        <div class="emoji">🥰🥟</div>
+
+        <h1>Yayyyyy!</h1>
+
+        <p>
+            Momo order confirmed? 😍
+        </p>
+
+        <p>
+            Ab jaldi se order kar do<br>
+            kuchupuchu ❤️
+        </p>
+
+        <div class="heart">♥ ♥ ♥</div>
+    </div>
+
+
+    <!-- PAGE 6 -->
+
+    <div id="page6" class="hidden">
+        <div class="emoji">😭</div>
+
+        <h1>Itne Bure Ho?</h1>
+
+        <p>
+            Ek plate momo bhi nahi?<br>
+            Achha phir se soch lo 🥺
+        </p>
+
+        <button onclick="showPage(4)">
+            Achha order karta hoon ❤️
+        </button>
+    </div>
+
+</div>
+
+<script>
+function showPage(number) {
+
+    for (let i = 1; i <= 6; i++) {
+        document.getElementById("page" + i)
+        .classList.add("hidden");
+    }
+
+    document.getElementById("page" + number)
+    .classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
